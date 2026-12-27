@@ -1,0 +1,7 @@
+step,rows
+Raw rows,54456
+Duplicate rows removed,805
+Rows dropped: missing start_time,569
+Invalid/outlier energy values set to missing,387
+Missing energy imputed (median by connector),1690
+Clean rows,53082

@@ -1,0 +1,5 @@
+connector_type,sessions,avg_energy_kwh,avg_duration_min
+CCS2,19960,28.1,51.6
+CHAdeMO,4509,28.09,48.9
+Bharat DC-001,6420,27.84,95.3
+Type 2 AC,22193,10.05,67.9

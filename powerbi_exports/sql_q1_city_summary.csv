@@ -1,0 +1,13 @@
+city,total_sessions,total_energy_kwh,avg_energy_per_session,stations
+Delhi,9055,172684.0,19.07,9
+Hyderabad,6489,155987.0,24.04,6
+Mumbai,6085,148412.0,24.39,8
+Bengaluru,11144,137695.0,12.36,9
+Chennai,5329,120119.0,22.54,6
+Pune,5131,105727.0,20.61,5
+Ahmedabad,2390,66168.0,27.69,4
+Kolkata,2110,59159.0,28.04,4
+Kochi,2062,45623.0,22.13,3
+Jaipur,1346,30826.0,22.9,3
+Chandigarh,953,26821.0,28.14,2
+Lucknow,988,20179.0,20.42,2

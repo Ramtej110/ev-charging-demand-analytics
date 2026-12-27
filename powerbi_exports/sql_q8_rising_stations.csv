@@ -1,0 +1,11 @@
+station_id,city,early_sessions,late_sessions,growth_pct
+ST001,Bengaluru,480,783,63.1
+ST060,Lucknow,152,244,60.5
+ST028,Hyderabad,349,543,55.6
+ST013,Delhi,314,487,55.1
+ST015,Delhi,55,84,52.7
+ST036,Chennai,314,452,43.9
+ST027,Hyderabad,329,473,43.8
+ST061,Lucknow,112,159,42.0
+ST039,Pune,384,545,41.9
+ST030,Hyderabad,262,360,37.4

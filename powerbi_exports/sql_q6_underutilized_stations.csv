@@ -1,0 +1,10 @@
+station_id,city,location,connector_type,sessions,utilization_pct,city_avg_util
+ST015,Delhi,Delhi - Hospital Road,CCS2,240,2.06,24.54
+ST012,Delhi,Delhi - Tech Park,Type 2 AC,158,2.3,24.54
+ST022,Mumbai,Mumbai - Railway Station,CHAdeMO,154,2.9,12.4
+ST050,Ahmedabad,Ahmedabad - Metro Station,Type 2 AC,80,3.16,10.72
+ST024,Mumbai,Mumbai - Highway Plaza,Type 2 AC,156,6.12,12.4
+ST033,Chennai,Chennai - Airport Road,CCS2,719,11.54,23.77
+ST007,Bengaluru,Bengaluru - Highway Plaza,CCS2,1415,12.16,30.35
+ST009,Bengaluru,Bengaluru - City Mall,Type 2 AC,872,12.72,30.35
+ST005,Bengaluru,Bengaluru - City Mall,Type 2 AC,931,13.9,30.35

@@ -1,0 +1,62 @@
+station_id,city,location,connector_type,station_capacity_kw,sessions,energy_kwh,utilization_pct
+ST001,Bengaluru,Bengaluru - Metro Station,Type 2 AC,22.0,1872,18842.39,27.41
+ST002,Bengaluru,Bengaluru - Residential Hub,Type 2 AC,22.0,1314,13163.58,19.2
+ST003,Bengaluru,Bengaluru - Residential Hub,Type 2 AC,7.4,974,9981.47,38.77
+ST004,Bengaluru,Bengaluru - Railway Station,Type 2 AC,7.4,1172,11954.56,46.61
+ST005,Bengaluru,Bengaluru - City Mall,Type 2 AC,22.0,931,9508.3,13.9
+ST006,Bengaluru,Bengaluru - Business District,Type 2 AC,7.4,1090,11097.22,43.15
+ST007,Bengaluru,Bengaluru - Highway Plaza,CCS2,120.0,1415,39196.21,12.16
+ST008,Bengaluru,Bengaluru - Tech Park,Type 2 AC,7.4,1504,15232.68,59.19
+ST009,Bengaluru,Bengaluru - City Mall,Type 2 AC,22.0,872,8718.45,12.72
+ST010,Delhi,Delhi - Residential Hub,Type 2 AC,7.4,1469,14502.83,56.49
+ST011,Delhi,Delhi - Highway Plaza,Type 2 AC,22.0,1456,14724.9,21.43
+ST012,Delhi,Delhi - Tech Park,Type 2 AC,22.0,158,1571.92,2.3
+ST013,Delhi,Delhi - Business District,CHAdeMO,50.0,1199,34446.24,22.89
+ST014,Delhi,Delhi - Metro Station,Type 2 AC,7.4,1361,13572.11,52.75
+ST015,Delhi,Delhi - Hospital Road,CCS2,120.0,240,6632.52,2.06
+ST016,Delhi,Delhi - City Mall,CCS2,60.0,914,25212.54,14.27
+ST017,Delhi,Delhi - Metro Station,CCS2,60.0,1295,35781.35,20.32
+ST018,Delhi,Delhi - Tech Park,Bharat DC-001,30.0,963,26240.07,28.33
+ST019,Mumbai,Mumbai - Hospital Road,CHAdeMO,50.0,800,21846.44,14.65
+ST020,Mumbai,Mumbai - Tech Park,CCS2,120.0,926,25818.81,8.03
+ST021,Mumbai,Mumbai - Metro Station,Type 2 AC,22.0,1080,10781.21,15.72
+ST022,Mumbai,Mumbai - Railway Station,CHAdeMO,50.0,154,4345.53,2.9
+ST023,Mumbai,Mumbai - Highway Plaza,CCS2,30.0,830,23536.57,25.44
+ST024,Mumbai,Mumbai - Highway Plaza,Type 2 AC,7.4,156,1577.46,6.12
+ST025,Mumbai,Mumbai - Highway Plaza,CCS2,120.0,1094,30897.65,9.6
+ST026,Mumbai,Mumbai - Metro Station,CCS2,60.0,1045,29608.31,16.76
+ST027,Hyderabad,Hyderabad - City Mall,Bharat DC-001,30.0,1216,33680.85,36.31
+ST028,Hyderabad,Hyderabad - Business District,Type 2 AC,7.4,1392,13903.45,54.05
+ST029,Hyderabad,Hyderabad - Business District,CCS2,30.0,857,23992.53,25.82
+ST030,Hyderabad,Hyderabad - City Mall,Bharat DC-001,15.0,952,26431.11,55.62
+ST031,Hyderabad,Hyderabad - Residential Hub,CCS2,30.0,1267,35234.74,37.88
+ST032,Hyderabad,Hyderabad - Metro Station,Bharat DC-001,30.0,805,22744.09,24.45
+ST033,Chennai,Chennai - Airport Road,CCS2,60.0,719,20425.09,11.54
+ST034,Chennai,Chennai - Airport Road,Type 2 AC,7.4,698,6999.77,27.19
+ST035,Chennai,Chennai - Business District,CCS2,30.0,1052,30037.24,32.34
+ST036,Chennai,Chennai - Business District,CCS2,30.0,1127,31714.3,34.26
+ST037,Chennai,Chennai - Residential Hub,Type 2 AC,22.0,994,10011.14,14.66
+ST038,Chennai,Chennai - Highway Plaza,CCS2,30.0,739,20931.88,22.62
+ST039,Pune,Pune - City Mall,Bharat DC-001,30.0,1383,38937.72,41.95
+ST040,Pune,Pune - City Mall,CCS2,60.0,819,22832.5,12.97
+ST041,Pune,Pune - Tech Park,Type 2 AC,22.0,1174,11738.46,17.18
+ST042,Pune,Pune - Hospital Road,Type 2 AC,22.0,931,9323.91,13.65
+ST043,Pune,Pune - Railway Station,CHAdeMO,50.0,824,22894.1,15.29
+ST044,Kolkata,Kolkata - Business District,CHAdeMO,50.0,566,15943.48,10.64
+ST045,Kolkata,Kolkata - Business District,CCS2,30.0,498,14084.58,15.21
+ST046,Kolkata,Kolkata - Highway Plaza,Bharat DC-001,15.0,535,14710.62,30.9
+ST047,Kolkata,Kolkata - Residential Hub,CCS2,30.0,511,14420.14,15.5
+ST048,Ahmedabad,Ahmedabad - Highway Plaza,CCS2,60.0,813,23114.3,13.05
+ST049,Ahmedabad,Ahmedabad - Airport Road,CCS2,30.0,649,17937.76,19.23
+ST050,Ahmedabad,Ahmedabad - Metro Station,Type 2 AC,7.4,80,815.62,3.16
+ST051,Ahmedabad,Ahmedabad - Railway Station,CCS2,120.0,848,24300.33,7.46
+ST052,Jaipur,Jaipur - Business District,Type 2 AC,22.0,380,3650.62,5.36
+ST053,Jaipur,Jaipur - Residential Hub,CHAdeMO,50.0,529,14774.13,9.91
+ST054,Jaipur,Jaipur - Hospital Road,CHAdeMO,50.0,437,12401.55,8.29
+ST055,Kochi,Kochi - Residential Hub,CCS2,30.0,567,15889.29,17.2
+ST056,Kochi,Kochi - Highway Plaza,CCS2,60.0,782,22538.05,12.7
+ST057,Kochi,Kochi - Highway Plaza,Type 2 AC,22.0,713,7195.95,10.46
+ST058,Chandigarh,Chandigarh - Highway Plaza,CCS2,120.0,337,9522.68,2.95
+ST059,Chandigarh,Chandigarh - Business District,CCS2,120.0,616,17297.91,5.44
+ST060,Lucknow,Lucknow - City Mall,Bharat DC-001,30.0,566,15989.65,17.22
+ST061,Lucknow,Lucknow - Business District,Type 2 AC,7.4,422,4189.81,16.34

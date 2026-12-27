@@ -1,0 +1,4 @@
+model,MAE,RMSE,R2
+Baseline (city-hour avg),0.728,1.114,0.517
+Linear Regression,0.922,1.317,0.325
+Random Forest,0.715,1.081,0.545
